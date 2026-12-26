@@ -1,0 +1,160 @@
+[
+  {
+    "key": {
+      "kt": "team",
+      "pk": "harbor"
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "name": "Harbor FC"
+  },
+  {
+    "key": {
+      "kt": "season",
+      "pk": "2026",
+      "loc": [
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "division": "Open"
+  },
+  {
+    "key": {
+      "kt": "player",
+      "pk": "p7"
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "name": "Mina Solberg"
+  },
+  {
+    "key": {
+      "kt": "registration",
+      "pk": 0,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p7"
+        }
+      }
+    },
+    "shirt": 7,
+    "position": "Forward",
+    "start": "2026-04-01T09:00:00.000Z",
+    "end": null,
+    "notes": "Historical training notes"
+  },
+  {
+    "key": {
+      "kt": "player",
+      "pk": "p8"
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "name": "Jon Dahl"
+  },
+  {
+    "key": {
+      "kt": "registration",
+      "pk": 1,
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ]
+    },
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      }
+    },
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p8"
+        }
+      }
+    },
+    "shirt": 1,
+    "position": "Keeper",
+    "start": "2026-04-01T09:00:00.000Z",
+    "end": null,
+    "notes": "Historical training notes"
+  }
+]

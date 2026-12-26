@@ -1,0 +1,61 @@
+{
+  "name": "@fjell/placement",
+  "version": "0.1.0",
+  "description": "Verified placement of versioned Fjell snapshots between PostgreSQL and S3 with bounded view warming and fenced rollback.",
+  "license": "Apache-2.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fjellgrunn/placement.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "docs",
+    "fixtures",
+    "examples",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE",
+    "FJELL_AGENT.json",
+    "agent"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "biome check src tests examples",
+    "test": "npm run build && node --test tests/unit.test.mjs",
+    "integration": "npm run build && node --test tests/integration.test.mjs",
+    "coverage": "npm run build && c8 --all --include 'dist/*.js' --reporter=text --reporter=json-summary --check-coverage --lines 95 --functions 95 --statements 95 --branches 90 node --test tests/*.test.mjs",
+    "example": "node examples/demo.mjs",
+    "lab": "bash tests/lab.sh"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1197.0",
+    "@fjell/schema": "https://codeload.github.com/fjellgrunn/schema/tar.gz/b73c7a57dffb9bb2b226257810a33ebb00d64fea",
+    "@fjell/store-codec": "https://codeload.github.com/fjellgrunn/store-codec/tar.gz/858551a7573f922bf3655949b09a5143a7c49ddc",
+    "@types/pg": "8.23.1",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "22.20.8",
+    "c8": "12.0.0",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "test-exclude": {
+      "glob": "15.0.14",
+      "minimatch": "11.0.26"
+    }
+  }
+}
