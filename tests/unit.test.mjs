@@ -172,3 +172,31 @@ test("a missing or foreign view can never become a complete detail request", asy
   for (const name of [null, undefined, "", "unknown", "toString", true])
     await assert.rejects(db.view(registration, name), { code: "VIEW" });
 });
+
+test("async telemetry rejection leaves the read intact and produces no unhandled rejection", async () => {
+  const packed = format.pack(season, 1);
+  const entry = packed.rows.find((row) => row.address === format.address(registration));
+  const rows = [
+    {
+      ...entry,
+      phase: "sql",
+      revision: 1,
+      model: format.fingerprint,
+      full_hash: entry.segments[""].hash,
+      segment: entry.segments.roster,
+    },
+  ];
+  const events = [];
+  const db = new PostgresPlacement({ query: async () => ({ rows }) }, null, profile, {
+    scope: "fixture",
+    onEvent: async (event) => {
+      await Promise.resolve();
+      events.push(event);
+      throw new Error("async telemetry offline");
+    },
+  });
+  assert.equal((await db.view(registration, "roster", 1)).value.fields.shirt, 7);
+  // node:test reports an unhandled rejection as a test failure on the next turn.
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.deepEqual(events, [{ kind: "sql", bytes: Buffer.byteLength(entry.hot) }]);
+});

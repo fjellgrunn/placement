@@ -45,7 +45,8 @@ export class Reader {
 
   #event(kind: "sql" | "hit" | "range" | "fallback" | "bypass", bytes: number) {
     try {
-      this.options.onEvent?.({ kind, bytes });
+      const callback = this.options.onEvent;
+      if (callback) void Promise.resolve(callback({ kind, bytes })).catch(() => undefined);
     } catch {
       /* Telemetry cannot determine the answer. */
     }
