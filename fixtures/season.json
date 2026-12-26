@@ -1,0 +1,82 @@
+{
+  "format": "fjell.domain/1",
+  "name": "CupPlacement",
+  "version": 1,
+  "items": {
+    "team": {
+      "id": "string",
+      "parents": [],
+      "fields": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "refs": {},
+      "views": {}
+    },
+    "player": {
+      "id": "string",
+      "parents": [],
+      "fields": {
+        "name": {
+          "type": "string"
+        }
+      },
+      "refs": {},
+      "views": {
+        "directory": [
+          "name"
+        ]
+      }
+    },
+    "season": {
+      "id": "string",
+      "parents": [
+        "team"
+      ],
+      "fields": {
+        "division": {
+          "type": "string"
+        }
+      },
+      "refs": {},
+      "views": {}
+    },
+    "registration": {
+      "id": "integer",
+      "parents": [
+        "season",
+        "team"
+      ],
+      "fields": {
+        "shirt": {
+          "type": "integer",
+          "min": 1,
+          "max": 99
+        },
+        "position": {
+          "type": "string"
+        },
+        "start": {
+          "type": "string"
+        },
+        "end": {
+          "type": "string",
+          "nullable": true
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "refs": {
+        "player": "player"
+      },
+      "views": {
+        "roster": [
+          "shirt",
+          "position"
+        ]
+      }
+    }
+  }
+}
