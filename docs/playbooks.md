@@ -5,7 +5,7 @@
 Run `npm ci && npm run lint && npm test && npm run lab` in the trusted source
 checkout. The last command builds, runs the coverage suite and exercises the
 example. It needs Docker access, Bash, curl, two available loopback ports and
-the two digest-pinned images in [tests/lab.sh](https://github.com/fjellgrunn/placement/blob/9a1b16fadf88e634aa13f7457fe53b54cb6046d5/tests/lab.sh). The script
+the two digest-pinned images in [tests/lab.sh](https://github.com/fjellgrunn/placement/blob/c2fd160f671718169098a72f0d89318432720d1e/tests/lab.sh). The script
 stops only its own disposable containers. Keep customer resources separate.
 
 For existing disposable local services use these environment variables

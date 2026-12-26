@@ -1,6 +1,6 @@
 # Verifying @fjell/placement 0.1.0
 
-Read the [reference suite](https://github.com/fjellgrunn/placement/blob/9a1b16fadf88e634aa13f7457fe53b54cb6046d5/tests/integration.test.mjs)
+Read the [reference suite](https://github.com/fjellgrunn/placement/blob/c2fd160f671718169098a72f0d89318432720d1e/tests/integration.test.mjs)
 and compare its SHA-256 with [the contract](../FJELL_AGENT.json).
 Use the matching checkout, or verify that later changes preserve the
 behavior under test. A package installation can omit source tests.

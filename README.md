@@ -15,7 +15,7 @@ package is private to npm publishing. This repository uses source releases.
 ## Reproduce a cold season
 
 From a trusted checkout, use Node.js 22.14+ or 24, npm, Bash, curl and Docker
-on Linux. Review the lockfile and [lab script](https://github.com/fjellgrunn/placement/blob/9a1b16fadf88e634aa13f7457fe53b54cb6046d5/tests/lab.sh) first.
+on Linux. Review the lockfile and [lab script](https://github.com/fjellgrunn/placement/blob/c2fd160f671718169098a72f0d89318432720d1e/tests/lab.sh) first.
 
 ```sh
 npm ci

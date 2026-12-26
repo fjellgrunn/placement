@@ -94,6 +94,7 @@ With verified SQL data, construct a reader with `useCold: false` to bypass
 both object reads and projection hits immediately. Never send driver errors,
 status, typed addresses, object keys, credentials or complete records to clients.
 The optional `onEvent` observer receives only a read kind and a byte count.
+Throwing or rejecting in the observer cannot interrupt a successful read.
 A fallback or bypass reports zero measured object payload, which does not
 estimate the cost of a failed request or the SQL standby.
 

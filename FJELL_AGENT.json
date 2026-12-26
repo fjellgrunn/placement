@@ -28,11 +28,11 @@
   },
   "evidence": {
     "repository": "https://github.com/fjellgrunn/placement",
-    "revision": "9a1b16fadf88e634aa13f7457fe53b54cb6046d5",
+    "revision": "c2fd160f671718169098a72f0d89318432720d1e",
     "referenceVersion": "0.1.0",
     "path": "tests/integration.test.mjs",
     "sha256": "929458f668a2d89ab135d98346a61ae759e2efbb577ea0105c5e6eb09cdaf85c",
-    "url": "https://github.com/fjellgrunn/placement/blob/9a1b16fadf88e634aa13f7457fe53b54cb6046d5/tests/integration.test.mjs",
+    "url": "https://github.com/fjellgrunn/placement/blob/c2fd160f671718169098a72f0d89318432720d1e/tests/integration.test.mjs",
     "requirements": "Use a trusted Node.js 22.14+ or 24 source checkout, npm, Bash, curl and Docker on Linux. The lab starts disposable services on loopback.",
     "sourceCommands": ["npm ci", "npm audit", "npm run lint", "npm test", "npm run lab"]
   },
